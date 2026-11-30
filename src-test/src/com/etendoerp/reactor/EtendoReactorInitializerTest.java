@@ -111,6 +111,16 @@ class EtendoReactorInitializerTest {
         return values.get(0);
       }
 
+      @Override
+      public Handle<EtendoReactorSetup> getHandle() {
+        throw new UnsupportedOperationException();
+      }
+
+      @Override
+      public Iterable<? extends Handle<EtendoReactorSetup>> handles() {
+        throw new UnsupportedOperationException();
+      }
+
     };
   }
 
